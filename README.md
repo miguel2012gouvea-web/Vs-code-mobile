@@ -166,3 +166,5 @@ app/src/main/java/com/vscode/mobile/
 5. Tap the **floating toggle button** to switch between the codespace list and your active codespace.
 6. Tap the **⋮ menu → View Mode** to toggle between **Mobile** (touch-optimised panels) and **Desktop** (full VS Code layout).
 7. Use **⋮ menu → Clear session & sign out** to clear cookies and sign out.
+
+8. APK build test.
